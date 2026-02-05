@@ -1,0 +1,289 @@
+{
+  "header": {
+    "resultCnt": 28,
+    "resultCode": "00",
+    "resultMsg": "정상 처리되었습니다."
+  },
+  "body": [
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) (1F) 1번 출입구 대합실로 이동",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 대합실 방향 엘리베이터 탑승",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) (2F) 대합실로 이동",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) 별내별가람 방면 엘리베이터 앞 표 내는 곳 통과",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 5,
+      "mvContDtl": "5) 별내별가람 방면 엘리베이터 탑승",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 6,
+      "mvContDtl": "6) (3F) 별내별가람 방면 승강장으로 이동",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 7,
+      "mvContDtl": "7) 승차 (휠체어칸)",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) (1F) 1번 출입구 대합실로 이동",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 대합실 방향 엘리베이터 탑승",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) (2F) 대합실로 이동",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) 상계 방면 엘리베이터 앞 표 내는 곳 통과",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 5,
+      "mvContDtl": "5) 상계 방면 엘리베이터 탑승",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 6,
+      "mvContDtl": "6) (3F) 상계 방면 승강장으로 이동",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 7,
+      "mvContDtl": "7) 승차 (휠체어칸)",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) (1F) 4번 출입구 대합실로 이동",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 대합실 방향 엘리베이터 탑승",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) (2F) 대합실로 이동",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) 별내별가람 방면 엘리베이터 앞 표 내는 곳 통과",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 5,
+      "mvContDtl": "5) 별내별가람 방면 엘리베이터 탑승",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 6,
+      "mvContDtl": "6) (3F) 별내별가람 방면 승강장으로 이동",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 7,
+      "mvContDtl": "7) 승차 (휠체어칸)",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "별내별가람 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) (1F) 4번 출입구 대합실로 이동",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 대합실 방향 엘리베이터 탑승",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) (2F) 대합실로 이동",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) 상계 방면 엘리베이터 앞 표 내는 곳 통과",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 5,
+      "mvContDtl": "5) 상계 방면 엘리베이터 탑승",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 6,
+      "mvContDtl": "6) (3F) 상계 방면 승강장으로 이동",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 7,
+      "mvContDtl": "7) 승차 (휠체어칸)",
+      "stMovePath": "4번 출입구 옆 엘리베이터",
+      "edMovePath": "상계 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0125_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    }
+  ]
+}

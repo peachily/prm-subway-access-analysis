@@ -1,0 +1,169 @@
+{
+  "header": {
+    "resultCnt": 16,
+    "resultCode": "00",
+    "resultMsg": "정상 처리되었습니다."
+  },
+  "body": [
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) (1F) 1번 출입구 옆 엘리베이터 탑승",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "구의 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) (2F) 대합실로 이동",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "구의 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 구의 방면 엘리베이터 탑승",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "구의 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) (3F) 표 내는 곳 통과 후 구의 방면 승강장으로 이동",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "구의 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 5,
+      "mvContDtl": "5) 승차 (휠체어칸)",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "구의 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) 1번 출입구 근처 엘리베이터 이용 지상2층 이동",
+      "stMovePath": "1번 출입구 근처 엘리베이터",
+      "edMovePath": "성수 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 개집표기 통과 후 고객안내센터 맞은편 성수방면 엘리베이터 탑승",
+      "stMovePath": "1번 출입구 근처 엘리베이터",
+      "edMovePath": "성수 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 지상3층으로 이동",
+      "stMovePath": "1번 출입구 근처 엘리베이터",
+      "edMovePath": "성수 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) 성수방면 승강장 이동",
+      "stMovePath": "1번 출입구 근처 엘리베이터",
+      "edMovePath": "성수 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) (1F) 6번 출입구 옆 엘리베이터 탑승",
+      "stMovePath": "6번 출입구 옆 엘리베이터",
+      "edMovePath": "구의 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) (3F) 표 내는 곳 통과 후 구의 방면 승강장 이동",
+      "stMovePath": "6번 출입구 옆 엘리베이터",
+      "edMovePath": "구의 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 승차(휠체어칸)",
+      "stMovePath": "6번 출입구 옆 엘리베이터",
+      "edMovePath": "구의 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) 6번 출입구 근처 엘리베이터 이용 지상2층 이동",
+      "stMovePath": "6번 출입구 근처 엘리베이터",
+      "edMovePath": "성수 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 개집표기 통과 후 고객안내센터 맞은편 성수방면 엘리베이터 탑승",
+      "stMovePath": "6번 출입구 근처 엘리베이터",
+      "edMovePath": "성수 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 지상3층으로 이동",
+      "stMovePath": "6번 출입구 근처 엘리베이터",
+      "edMovePath": "성수 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) 성수방면 승강장 이동",
+      "stMovePath": "6번 출입구 근처 엘리베이터",
+      "edMovePath": "성수 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0031_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    }
+  ]
+}

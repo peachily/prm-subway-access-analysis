@@ -1,0 +1,129 @@
+{
+  "header": {
+    "resultCnt": 12,
+    "resultCode": "00",
+    "resultMsg": "정상 처리되었습니다."
+  },
+  "body": [
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) 6번 출입구 근처 엘리베이터 이용",
+      "stMovePath": "6번 출입구 근처 엘리베이터",
+      "edMovePath": "낙성대방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0294_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 고객안내센터 앞 엘리베이터를 이용하여 지하2층으로 이동",
+      "stMovePath": "6번 출입구 근처 엘리베이터",
+      "edMovePath": "낙성대방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0294_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 승강장 이동",
+      "stMovePath": "6번 출입구 근처 엘리베이터",
+      "edMovePath": "낙성대방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0294_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) 6번 출입구 근처 엘리베이터 이용",
+      "stMovePath": "6번 출입구 근처 엘리베이터",
+      "edMovePath": "봉천방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0294_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 고객안내센터 앞 엘리베이터를 이용하여 지하2층으로 이동",
+      "stMovePath": "6번 출입구 근처 엘리베이터",
+      "edMovePath": "봉천방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0294_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 승강장 이동",
+      "stMovePath": "6번 출입구 근처 엘리베이터",
+      "edMovePath": "봉천방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0294_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) 2번 출입구 근처 엘리베이터 이용",
+      "stMovePath": "2번 출입구 근처 엘리베이터",
+      "edMovePath": "낙성대방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0294_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 고객안내센터 앞 엘리베이터를 이용하여 지하2층으로 이동",
+      "stMovePath": "2번 출입구 근처 엘리베이터",
+      "edMovePath": "낙성대방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0294_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 승강장 이동",
+      "stMovePath": "2번 출입구 근처 엘리베이터",
+      "edMovePath": "낙성대방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0294_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) 2번 출입구 근처 엘리베이터 이용",
+      "stMovePath": "2번 출입구 근처 엘리베이터",
+      "edMovePath": "봉천방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0294_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 고객안내센터 앞 엘리베이터를 이용하여 지하2층으로 이동",
+      "stMovePath": "2번 출입구 근처 엘리베이터",
+      "edMovePath": "봉천방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0294_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 승강장 이동",
+      "stMovePath": "2번 출입구 근처 엘리베이터",
+      "edMovePath": "봉천방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_2_0294_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    }
+  ]
+}

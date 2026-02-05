@@ -1,0 +1,269 @@
+{
+  "header": {
+    "resultCnt": 26,
+    "resultCode": "00",
+    "resultMsg": "정상 처리되었습니다."
+  },
+  "body": [
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) (1F) 8번 출입구 옆 엘리베이터 탑승",
+      "stMovePath": "8번 출입구 옆 엘리베이터",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) (B3) 표 내는 곳 통과 후 3호선 승강장 방향 엘리베이터 로 이동",
+      "stMovePath": "8번 출입구 옆 엘리베이터",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 3호선 승강장 방향 엘리베이터 탑승",
+      "stMovePath": "8번 출입구 옆 엘리베이터",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) (B4) 안국 방면 승강장으로 이동",
+      "stMovePath": "8번 출입구 옆 엘리베이터",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 5,
+      "mvContDtl": "5) 승차 (휠체어칸)",
+      "stMovePath": "8번 출입구 옆 엘리베이터",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) (1F) 8번 출입구 옆 엘리베이터 탑승",
+      "stMovePath": "8번 출입구 옆 엘리베이터",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) (B3) 표 내는 곳 통과 후 3호선 승강장 방향 엘리베이터 로 이동",
+      "stMovePath": "8번 출입구 옆 엘리베이터",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 3호선 승강장 방향 엘리베이터 탑승",
+      "stMovePath": "8번 출입구 옆 엘리베이터",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) (B4) 을지로 3가 방면 승강장으로 이동",
+      "stMovePath": "8번 출입구 옆 엘리베이터",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 5,
+      "mvContDtl": "5) 승차 (휠체어칸)",
+      "stMovePath": "8번 출입구 옆 엘리베이터",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) (1F) 2-1번 출입구 옆 엘리베이터 탑승",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 2-1번 출입구 지하1층 엘리베이터 하차",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) (B1) 1호선 종로3가(1)역 대합실로 이동",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) 1호선 종로3가(1)역 청량리방면 지하1층 엘리베이터 탑승",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 5,
+      "mvContDtl": "5) 1호선 종로3가(1)역 청량리방면 지하2층 엘리베이터 하차",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 6,
+      "mvContDtl": "6) 환승통로 이동 3호선 종로3가(3)역 지하2층 엘리베이터 탑승",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 7,
+      "mvContDtl": "7) 지하4층 안국 방향 승강장 도착",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 3,
+      "exitMvTpOrdr": 8,
+      "mvContDtl": "8) 승차 (휠체어칸)",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "안국 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_3_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) (1F) 2-1번 출입구 옆 엘리베이터 탑승",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 2-1번 출입구 지하1층 엘리베이터 하차",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) (B1) 1호선 종로3가(1)역 대합실로 이동",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) 1호선 종로3가(1)역 청량리방면 지하1층 엘리베이터 탑승",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 5,
+      "mvContDtl": "5) 1호선 종로3가(1)역 청량리방면 지하2층 엘리베이터 하차",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 6,
+      "mvContDtl": "6) 환승통로 이동 3호선 종로3가(3)역 지하2층 엘리베이터 탑승",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 7,
+      "mvContDtl": "7) 지하4층 을지로3가 방향 승강장 도착",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 4,
+      "exitMvTpOrdr": 8,
+      "mvContDtl": "8) 승차 (휠체어칸)",
+      "stMovePath": "2-1 출입구옆 엘리베이터 ",
+      "edMovePath": "을지로 3가 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_3_0515_4_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    }
+  ]
+}

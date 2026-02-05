@@ -1,0 +1,129 @@
+{
+  "header": {
+    "resultCnt": 12,
+    "resultCode": "00",
+    "resultMsg": "정상 처리되었습니다."
+  },
+  "body": [
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) (1F) 1번 출입구 옆 엘리베이터 탑승",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "미아 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0212_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) (B1) 대합실로 이동",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "미아 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0212_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 미아 방면 엘리베이터 앞 표 내는 곳 통과",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "미아 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0212_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) 미아 방면 엘리베이터 탑승",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "미아 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0212_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 5,
+      "mvContDtl": "5) (B2) 미아 방면 승강장으로 이동",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "미아 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0212_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 6,
+      "mvContDtl": "6) 승차 (휠체어칸)",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "미아 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0212_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) (1F) 1번 출입구 옆 엘리베이터 탑승",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "길음 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0212_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) (B1) 대합실로 이동",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "길음 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0212_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 길음 방면 엘리베이터 앞 표 내는 곳 통과",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "길음 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0212_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 4,
+      "mvContDtl": "4) 길음 방면 엘리베이터 탑승",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "길음 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0212_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 5,
+      "mvContDtl": "5) (B2) 길음 방면 승강장으로 이동",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "길음 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0212_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 6,
+      "mvContDtl": "6) 승차 (휠체어칸)",
+      "stMovePath": "1번 출입구 옆 엘리베이터",
+      "edMovePath": "길음 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0212_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "header": {
+    "resultCnt": 6,
+    "resultCode": "00",
+    "resultMsg": "정상 처리되었습니다."
+  },
+  "body": [
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) 9번 출입구 엘리베이터 탑승하여 지하1층 대합실로 이동",
+      "stMovePath": "9번 출입구 근처 엘리베이터",
+      "edMovePath": "4호선 동대문역사문화공원 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0155_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 고객안전실 앞 게이트(8번출구 방향) 통과 후, 엘리베이터를 탑승",
+      "stMovePath": "9번 출입구 근처 엘리베이터",
+      "edMovePath": "4호선 동대문역사문화공원 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0155_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 1,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 지하4층에서 하차하여  동대문역사문화공원 방면 승강장 이동",
+      "stMovePath": "9번 출입구 근처 엘리베이터",
+      "edMovePath": "4호선 동대문역사문화공원 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0155_1_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 1,
+      "mvContDtl": "1) 9번 출입구 엘리베이터 탑승하여 지하1층 대합실로 이동",
+      "stMovePath": "9번 출입구 근처 엘리베이터",
+      "edMovePath": "4호선 혜화 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0155_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 2,
+      "mvContDtl": "2) 고객안전실 앞 게이트(8번출구 방향) 통과 후, 엘리베이터를 탑승",
+      "stMovePath": "9번 출입구 근처 엘리베이터",
+      "edMovePath": "4호선 혜화 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0155_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    },
+    {
+      "mvPathMgNo": 2,
+      "exitMvTpOrdr": 3,
+      "mvContDtl": "3) 지하4층에서 하차하여 혜화 방면 승강장 이동",
+      "stMovePath": "9번 출입구 근처 엘리베이터",
+      "edMovePath": "4호선 혜화 방면",
+      "imgPath": "http://hc.kric.go.kr/hc/ext/images/visual/handicapped/mvPath/S1/S1_4_0155_2_1.png",
+      "elvtTpCd": null,
+      "elvtSttCd": null
+    }
+  ]
+}
